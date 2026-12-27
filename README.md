@@ -29,3 +29,20 @@ web application developed using Python Flask.
 3. Install requirements.
 4. Configure Gemini API key in .env.
 5. Run python app.py.
+
+## Project Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Assessment
+![Assessment](screenshots/assessment.png)
+
+### Career Roadmap
+![Roadmap](screenshots/roadmap.png)
